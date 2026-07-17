@@ -1,0 +1,7 @@
+{
+  "name": "board-push-functions",
+  "private": true,
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
